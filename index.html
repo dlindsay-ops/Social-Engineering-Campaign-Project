@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="D.J. Irvyn Regional Outdoor Wellness Expansion — academic supplier portal simulation.">
+<title>D.J. Irvyn | Supplier Registration</title>
+<style>
+:root{--navy:#183b2b;--blue:#477b50;--pale:#edf4ec;--ink:#203128;--muted:#647368;--line:#d8e3d8;--green:#315e3c;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f7f1;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #001a3430}
+.nav{max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 22px;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;color:white;text-decoration:none;font-weight:800;font-size:1.2rem;letter-spacing:.03em}
+.logo{width:46px;height:38px;border:2px solid #d9e8f8;clip-path:polygon(50% 0,100% 100%,0 100%);display:grid;place-items:center;font-size:0}
+.logo:after{content:"";width:23px;height:18px;border-left:3px solid white;border-top:3px solid white;transform:rotate(45deg) translate(2px,4px)}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:#eaf3ff;text-decoration:none;font-size:.92rem}.navlinks a:hover{text-decoration:underline}
+.project{font-size:.8rem;background:#315e3c;padding:7px 12px;border-radius:30px;white-space:nowrap}
+main{max-width:1180px;margin:24px auto;padding:0 18px}
+.hero{min-height:320px;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(90deg,#102f20ed,#102f2055),url('images/sauna-lakeside.jpg') center 48%/cover;color:white;display:flex;align-items:center;padding:42px}
+.hero-content{max-width:610px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700;color:#e0eedc}.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.08;margin:10px 0}.hero p{font-size:1.12rem;max-width:560px}
+.btn{display:inline-block;border:0;border-radius:8px;background:var(--blue);color:white;padding:12px 18px;text-decoration:none;font-weight:700;cursor:pointer}.btn:hover{background:#254f32}.btn.secondary{background:var(--navy)}
+.grid{display:grid;grid-template-columns:1.6fr .9fr;gap:20px;margin-top:22px}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:0 5px 18px #102d4b0b}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.55rem}h3{color:var(--navy);margin:0 0 8px}
+.profile{display:flex;gap:15px;align-items:center}.portrait{width:88px;height:88px;flex:0 0 88px;border-radius:50%;object-fit:cover;object-position:center;border:3px solid #dce8d9;background:#e8efe5}.initials{width:88px;height:88px;flex:0 0 88px;border-radius:50%;display:grid;place-items:center;background:#dce8d9;color:var(--navy);font-size:1.5rem;font-weight:800}
+.frankie-name{font-family:Georgia,serif;font-size:1.35rem;font-weight:700;letter-spacing:.015em;color:#315e3c;margin:0 0 4px;text-shadow:0 1px 0 #dce8f4}
+.small{font-size:.9rem;color:var(--muted)}.contact{margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-size:.9rem;overflow-wrap:anywhere}.contact p{margin:5px 0}.contact a{color:#315e3c}
+.pill{display:inline-block;background:#e9f1e7;color:#315e3c;border-radius:20px;padding:4px 9px;font-size:.78rem;font-weight:700}
+.products{margin-top:22px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{overflow:hidden;padding:0}.product img{width:100%;height:190px;object-fit:cover;display:block}.product-body{padding:16px}.product-body p{font-size:.9rem;color:var(--muted);margin:5px 0 12px}
+.details{margin-top:18px}.details summary{cursor:pointer;font-weight:700;color:var(--navy);padding:4px}.details p{color:var(--muted)}
+.portal{margin-top:22px}.notice{border-left:4px solid #b58b3b;background:#fff7e7;padding:12px 14px;border-radius:7px;color:#5b451e;font-size:.9rem;margin:14px 0}
+.form-intro{color:var(--muted);margin-top:-4px}.form-section{grid-column:1/-1;border-bottom:1px solid var(--line);padding:8px 0 5px;margin-top:5px;color:var(--navy);font-weight:800}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;font-weight:700;font-size:.9rem;margin-bottom:5px}input,select,textarea{width:100%;padding:11px;border:1px solid #bfcebf;border-radius:7px;background:white;color:var(--ink);font:inherit}textarea{min-height:82px;resize:vertical}.full{grid-column:1/-1}.hint{font-size:.8rem;color:var(--muted)}.checkrow{display:flex;gap:9px;align-items:flex-start;font-size:.9rem}.checkrow input{width:auto;margin-top:5px}
+#result{display:none;margin-top:18px;border:1px solid #b7d0b9;background:#f0f7ee;border-radius:10px;padding:18px}#result h3{color:#24583a}.account-id{font-family:monospace;background:#e0ecdf;padding:4px 8px;border-radius:5px}
+footer{margin-top:28px;background:var(--navy);color:#e9f1fa;padding:22px;text-align:center;font-size:.85rem}
+@media(max-width:800px){.nav{align-items:flex-start;flex-direction:column}.grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.hero{padding:28px;min-height:270px}}
+@media(max-width:540px){.navlinks{gap:12px}.cards{grid-template-columns:1fr}.hero{padding:22px}.profile{align-items:flex-start}form{grid-template-columns:1fr}.full,.form-section{grid-column:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="#home"><span class="logo" aria-hidden="true"></span><span>D.J. IRVYN<br><small style="font-size:.68rem;font-weight:400">Industrial &amp; Hospitality Group</small></span></a>
+    <nav class="navlinks" aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#initiative">Partnership</a><a href="#wellness">Wellness benefits</a><a href="#products">Sauna solutions</a><a href="#suppliers">Supplier evaluation</a><a href="#register">Create supplier account</a><a href="#contact">Contact</a>
+    </nav>
+    <span class="project">DJ-IR-2026-014</span>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Regional partnership opportunity</div>
+      <h1>Regional Outdoor Wellness Expansion</h1>
+      <p>Exploring outdoor sauna solutions and regional supplier partnerships across New Brunswick.</p>
+      <a class="btn" href="#initiative">Explore the initiative →</a>
+    </div>
+  </section>
+
+  <section class="grid" id="initiative">
+    <article class="panel">
+      <span class="pill">Partnership overview</span>
+      <h2 style="margin-top:12px">Building healthier communities</h2>
+      <p>D.J. Irvyn Industrial &amp; Hospitality Group is exploring a regional initiative focused on outdoor wellness spaces, hospitality experiences, and potential supplier relationships in New Brunswick.</p>
+      <p>The concept considers outdoor sauna formats, installation environments, delivery requirements, and ongoing service capabilities. Suppliers can review the project concept and provide a non-binding profile for this proposition.</p>
+      <details class="details" id="suppliers">
+        <summary>Supplier evaluation approach</summary>
+        <p>Procurement teams commonly review product suitability, warranty coverage, delivery capability, installation support, accessibility, sustainability, product documentation, and relevant safety certifications. Only information necessary to evaluate a potential business relationship should be requested.</p>
+      </details>
+    </article>
+    <aside class="panel" id="contact">
+      <div class="profile">
+        <img class="portrait" src="images/frankie-mcflurry.png" alt="Fictional profile portrait of Frankie McFlurry" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'initials',textContent:'FM','aria-label':'Frankie McFlurry initials'}))">
+        <div><h3 class="frankie-name">Frankie McFlurry</h3><div class="small">Director of Strategic Procurement &amp; Supplier Partnerships</div><div class="small">D.J. Irvyn Industrial &amp; Hospitality Group</div></div>
+      </div>
+      <div class="contact">
+        <p><strong>Email:</strong> frankie.mcflurry@dj-irvyn.example</p>
+        <p><strong>Direct:</strong> +1 (506) 555-0147</p>
+        <p><strong>Office:</strong> +1 (506) 555-0114</p>
+        <p><strong>Location:</strong> Saint John, New Brunswick, Canada</p>
+        <p><strong>Project reference:</strong> DJ-IR-2026-014</p>
+      </div>
+      <p class="small"></p>
+    </aside>
+  </section>
+
+  <section class="panel" id="wellness" style="margin-top:22px">
+    <span class="pill">Community wellness concept</span>
+    <h2 style="margin-top:12px">A welcoming space for rest, connection and wellbeing</h2>
+    <p>The Regional Outdoor Wellness Expansion is being explored as a place where adults can slow down, enjoy a calm environment, and connect with others. Sauna bathing may support relaxation and a sense of wellbeing, but it is not a treatment or a substitute for medical care.</p>
+    <div class="cards" style="margin-top:14px">
+      <article class="panel"><h3>For adults and older adults</h3><p>Some adult studies report short-term improvements in selected measures, while results vary. A 2025 systematic review included seven randomized trials: four in adults with a mean age under 60 reported reductions in total and LDL cholesterol, while three trials in adults 60+ found no significant blood-lipid changes.</p></article>
+      <article class="panel"><h3>For younger people</h3><p>Research involving children and teenagers is limited. The adult findings should not be applied to minors. Any family-oriented wellness space should prioritize non-heat activities, clear safety guidance, and adult supervision.</p></article>
+      <article class="panel"><h3>Designed around inclusion</h3><p>The initiative can also promote accessible outdoor spaces, quiet seating, nature access, social connection, and options for people who prefer not to use a sauna. Participation should always be voluntary.</p></article>
+    </div>
+    <div class="notice"><strong>Health and safety:</strong> Heat exposure is not suitable for everyone. Older adults and people with cardiovascular conditions, blood-pressure concerns, diabetes, seizure disorders, pregnancy, or medications that affect temperature regulation should seek individualized medical guidance. Children are more susceptible to heat-related illness; the Canadian National Collaborating Centre for Environmental Health notes that specific sauna-duration guidance for children was not found and says children should always be supervised.</div>
+    <p class="small"><strong>Research note:</strong> Evidence is still developing. A 2025 review of 20 randomized trials of passive-heating interventions found no significant pooled improvement for most cardiometabolic markers; a possible blood-pressure effect in certain subgroups should be interpreted cautiously. These findings do not establish that sauna use prevents disease.</p>
+    <p class="small">Selected sources: <a href="https://pubmed.ncbi.nlm.nih.gov/40914321/" target="_blank" rel="noopener">2025 systematic review of sauna/hot-spring use and blood lipids</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12490526/" target="_blank" rel="noopener">2025 systematic review and meta-analysis of passive heating</a> · <a href="https://ncceh.ca/resources/evidence-briefs/rapid-review-environmental-health-risks-and-safety-considerations-saunas" target="_blank" rel="noopener">Canadian NCCEH sauna safety review</a>.</p>
+  </section>
+
+  <section class="products" id="products">
+    <h2>Explore sauna solutions</h2>
+    <p class="small">Illustrative concepts for the Regional Outdoor Wellness Expansion.</p>
+    <div class="cards">
+      <article class="panel product"><img src="images/sauna-winter-barrel.jpg" alt="Outdoor barrel sauna in a winter woodland setting"><div class="product-body"><h3>Heritage Barrel Sauna</h3><p>A compact barrel-style concept for scenic outdoor settings.</p><span class="pill">Outdoor concept</span></div></article>
+      <article class="panel product"><img src="images/sauna-interior.jpg" alt="Warm timber sauna interior with bench seating"><div class="product-body"><h3>Timber Interior Experience</h3><p>A warm timber interior concept focused on comfort and practical design.</p><span class="pill">Interior concept</span></div></article>
+      <article class="panel product"><img src="images/sauna-lakeside.jpg" alt="Lakeside outdoor wellness deck beside a sauna setting"><div class="product-body"><h3>Lakeside Wellness Retreat</h3><p>An outdoor retreat concept designed around natural surroundings.</p><span class="pill">Retreat concept</span></div></article>
+    </div>
+  </section>
+
+  <section class="panel portal" id="register">
+    <span class="pill">Supplier onboarding</span>
+    <h2 style="margin-top:12px">Create a Supplier Account</h2>
+    <p class="form-intro">Start with creating your account, then complete the supplier's business profile and capability details for this project.</p>
+    <div class="notice"><strong>Disclaimer:</strong>Submitting an application does not guarantee success or selection. While we appreciate your interest, not everyone who applies will make it through the process. Best of luck!</div>
+
+    <div id="accountStart">
+      <button class="btn" id="showAccount" type="button">Create Account →</button>
+      <p class="hint">The following step completes your application of interest.</p>
+    </div>
+    <form id="demoAccountForm" style="display:none" autocomplete="off">
+      <div class="form-section">Account details</div>
+      <div><label for="demoUsername">Username *</label><input id="demoUsername" name="demoUsername" required maxlength="40" autocomplete="off" placeholder="e.g. John Doe"></div>
+      <div><label for="demoPassword">Password *</label><input id="demoPassword" name="demoPassword" type="password" required minlength="4" maxlength="40" autocomplete="new-password" placeholder="Enter your password"><div class="hint"></div></div>
+      <div class="full checkrow"><input id="demoOnly" type="checkbox" required><label for="demoOnly">For security purposes, please use your assigned demonstration credentials. *</label></div>
+      <div class="full"><button class="btn" type="submit">Continue to Supplier Profile →</button> <button class="btn secondary" id="cancelAccount" type="button">Cancel</button></div>
+    </form>
+    <div id="supplierProfile" style="display:none">
+    <p class="pill">Account step complete</p>
+    <p class="hint"> Continue with business details only.</p>
+    <form id="supplierForm">
+      <div class="form-section">1. Supplier business profile</div>
+      <div><label for="company">Supplier / company name *</label><input id="company" name="company" required maxlength="100" placeholder="e.g. North Shore Outdoor Products"></div>
+      <div><label for="businessType">Business type *</label><select id="businessType" name="businessType" required><option value="">Select business type</option><option>Manufacturer</option><option>Distributor / wholesaler</option><option>Retailer</option><option>Installation and service provider</option><option>Other business supplier</option></select></div>
+      <div><label for="website">Business website (optional)</label><input id="website" name="website" type="url" placeholder="https://example.com"></div>
+      <div><label for="region">Primary operating region *</label><select id="region" name="region" required><option value="">Select region</option><option>Saint John and Southern New Brunswick</option><option>Central New Brunswick</option><option>Northern New Brunswick</option><option>Across New Brunswick</option><option>Atlantic Canada</option><option>Other</option></select></div>
+
+      <div class="form-section">2. Products and services</div>
+      <div><label for="category">Primary product / service category *</label><select id="category" name="category" required><option value="">Select category</option><option>Outdoor barrel saunas</option><option>Modular / cabin saunas</option><option>Commercial sauna systems</option><option>Sauna heaters and components</option><option>Site preparation and installation</option><option>Maintenance and repair</option><option>Multiple categories</option></select></div>
+      <div><label for="capacity">Estimated supply capacity *</label><select id="capacity" name="capacity" required><option value="">Select capacity</option><option>1–2 units per quarter</option><option>3–5 units per quarter</option><option>6–10 units per quarter</option><option>More than 10 units per quarter</option><option>Project-dependent / to be discussed</option></select></div>
+      <div><label for="delivery">Delivery capability *</label><select id="delivery" name="delivery" required><option value="">Select delivery capability</option><option>Local delivery</option><option>Regional delivery within New Brunswick</option><option>Atlantic Canada delivery</option><option>Third-party freight arrangement</option><option>Not offered</option></select></div>
+      <div><label for="installation">Installation support *</label><select id="installation" name="installation" required><option value="">Select installation support</option><option>In-house installation team</option><option>Approved installation partners</option><option>Installation guidance only</option><option>Not offered</option></select></div>
+      <div><label for="warranty">Typical warranty coverage *</label><select id="warranty" name="warranty" required><option value="">Select warranty range</option><option>Under 1 year</option><option>1–2 years</option><option>3–5 years</option><option>More than 5 years</option><option>Varies by product</option></select></div>
+      <div><label for="leadtime">Typical lead time *</label><select id="leadtime" name="leadtime" required><option value="">Select lead time</option><option>Under 4 weeks</option><option>4–8 weeks</option><option>2–4 months</option><option>More than 4 months</option><option>Depends on configuration</option></select></div>
+
+      <div class="form-section">3. Documentation and project fit</div>
+      <div><label for="certs">Relevant certifications / standards</label><input id="certs" name="certs" maxlength="160" placeholder="e.g. applicable product safety certifications"></div>
+      <div><label for="service">After-sales support *</label><select id="service" name="service" required><option value="">Select support option</option><option>Maintenance and repairs</option><option>Parts and replacement support</option><option>Telephone / email technical support</option><option>Multiple support options</option><option>Not offered</option></select></div>
+      <div class="full"><label for="notes">Additional business capabilities or project considerations</label><textarea id="notes" name="notes" maxlength="500" placeholder="Describe relevant product options, customization, accessibility features, sustainability practices, or service coverage. Do not include confidential or personal information."></textarea></div>
+      <div class="full checkrow"><input id="confirm" type="checkbox" required><label for="confirm">I confirm that the information entered is true to the best of my knowledge.*</label></div>
+      <div class="full"><button class="btn" type="submit">Create Supplier Profile →</button> <span class="hint">Fields marked * are required.</span></div>
+    </form>
+    </div>
+
+    <div id="result" role="status" aria-live="polite">
+      <h3>Supplier profile created</h3>
+      <p>Your sample business profile has been reviewed locally for this demonstration. No information was transmitted or saved.</p>
+      <p><strong>Reference:</strong> <span class="account-id" id="accountRef">DJ-SUP-DEMO</span></p>
+      <p><strong>Training reminder:</strong> Before submitting supplier information to an unexpected portal, independently verify the organization, sender, website domain, project reference, and why each requested field is necessary. A legitimate supplier onboarding process should explain how business information is used and protected.</p>
+      <button class="btn secondary" id="resetForm" type="button">Reset demo form</button>
+    </div>
+  </section>
+</main>
+<footer>
+  <strong>D.J. IRVYN</strong> · Industrial &amp; Hospitality Group<br>
+  Cybersecurity Concepts I Social Engineering Campaign.
+</footer>
+<script>
+const accountStart = document.getElementById('accountStart');
+const accountForm = document.getElementById('demoAccountForm');
+const supplierProfile = document.getElementById('supplierProfile');
+const supplierForm = document.getElementById('supplierForm');
+const result = document.getElementById('result');
+
+document.getElementById('showAccount').addEventListener('click', () => {
+  accountStart.style.display = 'none';
+  accountForm.style.display = 'grid';
+  document.getElementById('demoUsername').focus();
+});
+document.getElementById('cancelAccount').addEventListener('click', () => {
+  accountForm.reset();
+  accountForm.style.display = 'none';
+  accountStart.style.display = 'block';
+});
+accountForm.addEventListener('submit', event => {
+  event.preventDefault();
+  if (!accountForm.reportValidity()) return;
+  // Values are deliberately not read, stored, logged, or transmitted.
+  accountForm.reset();
+  accountForm.style.display = 'none';
+  supplierProfile.style.display = 'block';
+  document.getElementById('company').focus();
+});
+supplierForm.addEventListener('submit', function(event) {
+  event.preventDefault();
+  if (!supplierForm.reportValidity()) return;
+  document.getElementById('accountRef').textContent = 'DJ-SUP-DEMO-' + Math.floor(1000 + Math.random() * 9000);
+  result.style.display = 'block';
+  result.scrollIntoView({behavior:'smooth', block:'center'});
+});
+document.getElementById('resetForm').addEventListener('click', function() {
+  supplierForm.reset();
+  result.style.display = 'none';
+  supplierProfile.style.display = 'none';
+  accountForm.reset();
+  accountForm.style.display = 'none';
+  accountStart.style.display = 'block';
+  document.getElementById('register').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>
